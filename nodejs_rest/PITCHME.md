@@ -20,7 +20,8 @@
 
 - Think about your entities
 - GET methods for listing/searching and detail
-- POST method(s) for adding/updating
+- POST method(s) for adding
+- To be correct should use PATCH/PUT for updating 
 - DELETE method (not necessary for the assignment)
 
 ---
